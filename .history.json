@@ -1759,6 +1759,9 @@
     ],
     "distance": [
       "space"
+    ],
+    "averred": [
+      "aver"
     ]
   },
   "changes": [
@@ -7782,6 +7785,14 @@
       "replacement_word": "space",
       "display_replacement": "space",
       "similarity": 0.3636
+    },
+    {
+      "timestamp": "2026-11-30T15:06:19.863902Z",
+      "index": 2410,
+      "original_word": "averred",
+      "replacement_word": "aver",
+      "display_replacement": "averred",
+      "similarity": 1.0
     }
   ]
 }
