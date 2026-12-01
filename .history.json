@@ -1307,7 +1307,8 @@
       "read"
     ],
     "hint": [
-      "clue"
+      "clue",
+      "speck"
     ],
     "wild": [
       "wilderness"
@@ -7824,6 +7825,14 @@
       "replacement_word": "descend",
       "display_replacement": "descending",
       "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-01T22:25:14.742850Z",
+      "index": 2244,
+      "original_word": "hint",
+      "replacement_word": "speck",
+      "display_replacement": "speck",
+      "similarity": 0.1176
     }
   ]
 }
