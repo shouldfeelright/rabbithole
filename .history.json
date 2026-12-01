@@ -856,7 +856,8 @@
     ],
     "falling": [
       "pass",
-      "fall"
+      "fall",
+      "descend"
     ],
     "leave": [
       "lead"
@@ -7815,6 +7816,14 @@
       "replacement_word": "cause",
       "display_replacement": "cause",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-01T22:25:08.873282Z",
+      "index": 347,
+      "original_word": "falling",
+      "replacement_word": "descend",
+      "display_replacement": "descending",
+      "similarity": 0.3333
     }
   ]
 }
