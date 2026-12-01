@@ -1765,6 +1765,9 @@
     ],
     "minified": [
       "lessen"
+    ],
+    "have": [
+      "cause"
     ]
   },
   "changes": [
@@ -7804,6 +7807,14 @@
       "replacement_word": "lessen",
       "display_replacement": "lessened",
       "similarity": 0.2857
+    },
+    {
+      "timestamp": "2026-12-01T22:25:02.651436Z",
+      "index": 185,
+      "original_word": "have",
+      "replacement_word": "cause",
+      "display_replacement": "cause",
+      "similarity": 0.4
     }
   ]
 }
