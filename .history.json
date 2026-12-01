@@ -1770,6 +1770,9 @@
     ],
     "have": [
       "cause"
+    ],
+    "verbalizing": [
+      "speak"
     ]
   },
   "changes": [
@@ -7833,6 +7836,14 @@
       "replacement_word": "speck",
       "display_replacement": "speck",
       "similarity": 0.1176
+    },
+    {
+      "timestamp": "2026-12-01T22:25:20.532577Z",
+      "index": 921,
+      "original_word": "verbalizing",
+      "replacement_word": "speak",
+      "display_replacement": "speaking",
+      "similarity": 0.8889
     }
   ]
 }
