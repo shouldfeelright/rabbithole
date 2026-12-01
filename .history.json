@@ -1703,7 +1703,8 @@
       "probable"
     ],
     "tailed": [
-      "tail"
+      "tail",
+      "dog"
     ],
     "picture": [
       "ikon"
@@ -7844,6 +7845,14 @@
       "replacement_word": "speak",
       "display_replacement": "speaking",
       "similarity": 0.8889
+    },
+    {
+      "timestamp": "2026-12-01T22:25:26.311587Z",
+      "index": 465,
+      "original_word": "tailed",
+      "replacement_word": "dog",
+      "display_replacement": "dogged",
+      "similarity": 1.0
     }
   ]
 }
