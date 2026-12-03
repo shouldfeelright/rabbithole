@@ -1774,6 +1774,9 @@
     ],
     "verbalizing": [
       "speak"
+    ],
+    "snoozing": [
+      "doze"
     ]
   },
   "changes": [
@@ -7852,6 +7855,14 @@
       "original_word": "tailed",
       "replacement_word": "dog",
       "display_replacement": "dogged",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-03T03:36:07.517346Z",
+      "index": 1085,
+      "original_word": "snoozing",
+      "replacement_word": "doze",
+      "display_replacement": "dozing",
       "similarity": 1.0
     }
   ]
