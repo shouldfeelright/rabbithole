@@ -1777,6 +1777,9 @@
     ],
     "snoozing": [
       "doze"
+    ],
+    "manus": [
+      "hand"
     ]
   },
   "changes": [
@@ -7863,6 +7866,14 @@
       "original_word": "snoozing",
       "replacement_word": "doze",
       "display_replacement": "dozing",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-04T05:04:00.499571Z",
+      "index": 2485,
+      "original_word": "manus",
+      "replacement_word": "hand",
+      "display_replacement": "hand",
       "similarity": 1.0
     }
   ]
