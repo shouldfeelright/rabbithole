@@ -526,7 +526,8 @@
       "choke",
       "locomote",
       "function",
-      "travel"
+      "travel",
+      "proceed"
     ],
     "be": [
       "comprise",
@@ -7875,6 +7876,14 @@
       "replacement_word": "hand",
       "display_replacement": "hand",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-04T05:04:05.940589Z",
+      "index": 2021,
+      "original_word": "going",
+      "replacement_word": "proceed",
+      "display_replacement": "proceeding",
+      "similarity": 0.25
     }
   ]
 }
