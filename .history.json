@@ -929,7 +929,8 @@
     ],
     "getting": [
       "acquire",
-      "let"
+      "let",
+      "sire"
     ],
     "menage": [
       "household"
@@ -7904,6 +7905,14 @@
       "replacement_word": "windup",
       "display_replacement": "windup",
       "similarity": 0.7368
+    },
+    {
+      "timestamp": "2026-12-05T13:09:21.008163Z",
+      "index": 1247,
+      "original_word": "getting",
+      "replacement_word": "sire",
+      "display_replacement": "siring",
+      "similarity": 0.4
     }
   ]
 }
