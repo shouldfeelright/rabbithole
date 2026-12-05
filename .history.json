@@ -928,7 +928,8 @@
       "soda"
     ],
     "getting": [
-      "acquire"
+      "acquire",
+      "let"
     ],
     "menage": [
       "household"
@@ -7884,6 +7885,14 @@
       "replacement_word": "proceed",
       "display_replacement": "proceeding",
       "similarity": 0.25
+    },
+    {
+      "timestamp": "2026-12-05T13:09:11.928732Z",
+      "index": 107,
+      "original_word": "getting",
+      "replacement_word": "let",
+      "display_replacement": "letting",
+      "similarity": 0.5
     }
   ]
 }
