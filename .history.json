@@ -1786,6 +1786,9 @@
     ],
     "closing": [
       "windup"
+    ],
+    "always": [
+      "e'er"
     ]
   },
   "changes": [
@@ -7913,6 +7916,14 @@
       "replacement_word": "sire",
       "display_replacement": "siring",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-05T13:09:25.352298Z",
+      "index": 2096,
+      "original_word": "always",
+      "replacement_word": "e'er",
+      "display_replacement": "e'er",
+      "similarity": 1.0
     }
   ]
 }
