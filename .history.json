@@ -1782,6 +1782,9 @@
     ],
     "manus": [
       "hand"
+    ],
+    "closing": [
+      "windup"
     ]
   },
   "changes": [
@@ -7893,6 +7896,14 @@
       "replacement_word": "let",
       "display_replacement": "letting",
       "similarity": 0.5
+    },
+    {
+      "timestamp": "2026-12-05T13:09:16.358913Z",
+      "index": 1667,
+      "original_word": "closing",
+      "replacement_word": "windup",
+      "display_replacement": "windup",
+      "similarity": 0.7368
     }
   ]
 }
