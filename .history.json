@@ -1789,6 +1789,9 @@
     ],
     "always": [
       "e'er"
+    ],
+    "kind": [
+      "sort"
     ]
   },
   "changes": [
@@ -7923,6 +7926,14 @@
       "original_word": "always",
       "replacement_word": "e'er",
       "display_replacement": "e'er",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-06T13:07:57.238614Z",
+      "index": 1916,
+      "original_word": "kind",
+      "replacement_word": "sort",
+      "display_replacement": "sort",
       "similarity": 1.0
     }
   ]
