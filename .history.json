@@ -1792,6 +1792,9 @@
     ],
     "kind": [
       "sort"
+    ],
+    "function": [
+      "office"
     ]
   },
   "changes": [
@@ -7935,6 +7938,14 @@
       "replacement_word": "sort",
       "display_replacement": "sort",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-06T13:08:03.257261Z",
+      "index": 442,
+      "original_word": "function",
+      "replacement_word": "office",
+      "display_replacement": "office",
+      "similarity": 0.1429
     }
   ]
 }
