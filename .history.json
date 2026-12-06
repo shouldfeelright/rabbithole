@@ -1795,6 +1795,9 @@
     ],
     "function": [
       "office"
+    ],
+    "darkness": [
+      "shadow"
     ]
   },
   "changes": [
@@ -7946,6 +7949,14 @@
       "replacement_word": "office",
       "display_replacement": "office",
       "similarity": 0.1429
+    },
+    {
+      "timestamp": "2026-12-06T13:08:09.165406Z",
+      "index": 411,
+      "original_word": "darkness",
+      "replacement_word": "shadow",
+      "display_replacement": "shadow",
+      "similarity": 0.8
     }
   ]
 }
