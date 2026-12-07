@@ -204,7 +204,8 @@
     "get": [
       "acquire",
       "obtain",
-      "produce"
+      "produce",
+      "grow"
     ],
     "thought": [
       "thinking",
@@ -7968,6 +7969,14 @@
       "replacement_word": "ruination",
       "display_replacement": "ruination",
       "similarity": 0.2353
+    },
+    {
+      "timestamp": "2026-12-07T14:57:42.885550Z",
+      "index": 4,
+      "original_word": "get",
+      "replacement_word": "grow",
+      "display_replacement": "grow",
+      "similarity": 0.4
     }
   ]
 }
