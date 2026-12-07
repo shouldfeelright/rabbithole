@@ -1163,7 +1163,8 @@
     ],
     "people": [
       "masses",
-      "citizenry"
+      "citizenry",
+      "multitude"
     ],
     "equalled": [
       "equal",
@@ -7976,6 +7977,14 @@
       "original_word": "get",
       "replacement_word": "grow",
       "display_replacement": "grow",
+      "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-07T14:57:49.355047Z",
+      "index": 770,
+      "original_word": "people",
+      "replacement_word": "multitude",
+      "display_replacement": "multitude",
       "similarity": 0.4
     }
   ]
