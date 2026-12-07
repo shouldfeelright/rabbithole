@@ -1798,6 +1798,9 @@
     ],
     "darkness": [
       "shadow"
+    ],
+    "downfall": [
+      "ruination"
     ]
   },
   "changes": [
@@ -7957,6 +7960,14 @@
       "replacement_word": "shadow",
       "display_replacement": "shadow",
       "similarity": 0.8
+    },
+    {
+      "timestamp": "2026-12-07T14:57:36.242504Z",
+      "index": 584,
+      "original_word": "downfall",
+      "replacement_word": "ruination",
+      "display_replacement": "ruination",
+      "similarity": 0.2353
     }
   ]
 }
