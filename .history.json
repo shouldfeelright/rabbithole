@@ -1803,6 +1803,9 @@
     ],
     "downfall": [
       "ruination"
+    ],
+    "shoulders": [
+      "berm"
     ]
   },
   "changes": [
@@ -7986,6 +7989,14 @@
       "replacement_word": "multitude",
       "display_replacement": "multitude",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-07T14:57:56.001874Z",
+      "index": 1570,
+      "original_word": "shoulders",
+      "replacement_word": "berm",
+      "display_replacement": "berm",
+      "similarity": 0.2857
     }
   ]
 }
