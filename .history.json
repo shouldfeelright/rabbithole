@@ -414,7 +414,8 @@
       "originate"
     ],
     "candle": [
-      "cd"
+      "cd",
+      "candela"
     ],
     "labelled": [
       "label",
@@ -8008,6 +8009,14 @@
       "replacement_word": "tiddler",
       "display_replacement": "tiddler",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-08T15:20:21.192411Z",
+      "index": 2081,
+      "original_word": "candle",
+      "replacement_word": "candela",
+      "display_replacement": "candela",
+      "similarity": 0.1053
     }
   ]
 }
