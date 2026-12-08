@@ -1806,6 +1806,9 @@
     ],
     "shoulders": [
       "berm"
+    ],
+    "minor": [
+      "tiddler"
     ]
   },
   "changes": [
@@ -7997,6 +8000,14 @@
       "replacement_word": "berm",
       "display_replacement": "berm",
       "similarity": 0.2857
+    },
+    {
+      "timestamp": "2026-12-08T15:20:15.949835Z",
+      "index": 2384,
+      "original_word": "minor",
+      "replacement_word": "tiddler",
+      "display_replacement": "tiddler",
+      "similarity": 1.0
     }
   ]
 }
