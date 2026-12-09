@@ -1810,6 +1810,9 @@
     ],
     "minor": [
       "tiddler"
+    ],
+    "siring": [
+      "beget"
     ]
   },
   "changes": [
@@ -8017,6 +8020,14 @@
       "replacement_word": "candela",
       "display_replacement": "candela",
       "similarity": 0.1053
+    },
+    {
+      "timestamp": "2026-12-09T17:45:53.769678Z",
+      "index": 1247,
+      "original_word": "siring",
+      "replacement_word": "beget",
+      "display_replacement": "begetting",
+      "similarity": 1.0
     }
   ]
 }
