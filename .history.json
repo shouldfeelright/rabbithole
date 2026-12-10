@@ -184,7 +184,8 @@
       "birth",
       "receive",
       "make",
-      "own"
+      "own",
+      "throw"
     ],
     "indeed": [
       "so"
@@ -8028,6 +8029,14 @@
       "replacement_word": "beget",
       "display_replacement": "begetting",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-10T19:26:06.252262Z",
+      "index": 1788,
+      "original_word": "had",
+      "replacement_word": "throw",
+      "display_replacement": "threw",
+      "similarity": 0.3333
     }
   ]
 }
