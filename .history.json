@@ -264,7 +264,8 @@
       "dress",
       "manage",
       "act",
-      "set"
+      "set",
+      "exercise"
     ],
     "did": [
       "behave",
@@ -8037,6 +8038,14 @@
       "replacement_word": "throw",
       "display_replacement": "threw",
       "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-10T19:26:11.503884Z",
+      "index": 1050,
+      "original_word": "Do",
+      "replacement_word": "exercise",
+      "display_replacement": "exercise",
+      "similarity": 0.4
     }
   ]
 }
