@@ -1815,6 +1815,9 @@
     ],
     "siring": [
       "beget"
+    ],
+    "mouse": [
+      "shiner"
     ]
   },
   "changes": [
@@ -8046,6 +8049,14 @@
       "replacement_word": "exercise",
       "display_replacement": "exercise",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-11T20:38:33.065130Z",
+      "index": 996,
+      "original_word": "mouse",
+      "replacement_word": "shiner",
+      "display_replacement": "shiner",
+      "similarity": 0.0833
     }
   ]
 }
