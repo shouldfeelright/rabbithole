@@ -953,7 +953,8 @@
       "booster"
     ],
     "came": [
-      "descend"
+      "descend",
+      "occur"
     ],
     "cool": [
       "sang-froid"
@@ -8057,6 +8058,14 @@
       "replacement_word": "shiner",
       "display_replacement": "shiner",
       "similarity": 0.0833
+    },
+    {
+      "timestamp": "2026-12-12T19:26:00.989306Z",
+      "index": 1348,
+      "original_word": "came",
+      "replacement_word": "occur",
+      "display_replacement": "occurred",
+      "similarity": 0.4
     }
   ]
 }
