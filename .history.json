@@ -1819,6 +1819,9 @@
     ],
     "mouse": [
       "shiner"
+    ],
+    "visualised": [
+      "see"
     ]
   },
   "changes": [
@@ -8066,6 +8069,14 @@
       "replacement_word": "occur",
       "display_replacement": "occurred",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-12T19:26:06.282164Z",
+      "index": 241,
+      "original_word": "visualised",
+      "replacement_word": "see",
+      "display_replacement": "seen",
+      "similarity": 0.2857
     }
   ]
 }
