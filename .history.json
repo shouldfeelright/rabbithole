@@ -1822,6 +1822,9 @@
     ],
     "visualised": [
       "see"
+    ],
+    "gabardine": [
+      "flannel"
     ]
   },
   "changes": [
@@ -8077,6 +8080,14 @@
       "replacement_word": "see",
       "display_replacement": "seen",
       "similarity": 0.2857
+    },
+    {
+      "timestamp": "2026-12-13T18:56:48.708861Z",
+      "index": 1193,
+      "original_word": "gabardine",
+      "replacement_word": "flannel",
+      "display_replacement": "flannel",
+      "similarity": 0.8571
     }
   ]
 }
