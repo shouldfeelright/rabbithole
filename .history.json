@@ -1463,7 +1463,8 @@
       "adequate"
     ],
     "wishing": [
-      "wish"
+      "wish",
+      "care"
     ],
     "worry": [
       "trouble"
@@ -8088,6 +8089,14 @@
       "replacement_word": "flannel",
       "display_replacement": "flannel",
       "similarity": 0.8571
+    },
+    {
+      "timestamp": "2026-12-14T20:37:45.310658Z",
+      "index": 1576,
+      "original_word": "wishing",
+      "replacement_word": "care",
+      "display_replacement": "caring",
+      "similarity": 0.2222
     }
   ]
 }
