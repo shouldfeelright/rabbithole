@@ -1831,6 +1831,9 @@
     ],
     "hardly": [
       "scarcely"
+    ],
+    "endured": [
+      "stand"
     ]
   },
   "changes": [
@@ -8126,6 +8129,14 @@
       "replacement_word": "scarcely",
       "display_replacement": "scarcely",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-14T20:38:06.915636Z",
+      "index": 920,
+      "original_word": "endured",
+      "replacement_word": "stand",
+      "display_replacement": "stood",
+      "similarity": 0.2
     }
   ]
 }
