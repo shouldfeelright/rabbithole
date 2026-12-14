@@ -1828,6 +1828,9 @@
     ],
     "gabardine": [
       "flannel"
+    ],
+    "hardly": [
+      "scarcely"
     ]
   },
   "changes": [
@@ -8114,6 +8117,14 @@
       "original_word": "however",
       "replacement_word": "nonetheless",
       "display_replacement": "nonetheless",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-14T20:38:01.590757Z",
+      "index": 2346,
+      "original_word": "hardly",
+      "replacement_word": "scarcely",
+      "display_replacement": "scarcely",
       "similarity": 1.0
     }
   ]
