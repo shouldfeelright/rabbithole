@@ -364,7 +364,8 @@
       "construe",
       "check",
       "meet",
-      "find"
+      "find",
+      "watch"
     ],
     "shortly": [
       "presently"
@@ -8097,6 +8098,14 @@
       "replacement_word": "care",
       "display_replacement": "caring",
       "similarity": 0.2222
+    },
+    {
+      "timestamp": "2026-12-14T20:37:50.781373Z",
+      "index": 897,
+      "original_word": "see",
+      "replacement_word": "watch",
+      "display_replacement": "watch",
+      "similarity": 0.4
     }
   ]
 }
