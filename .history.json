@@ -791,7 +791,8 @@
     ],
     "however": [
       "notwithstanding",
-      "yet"
+      "yet",
+      "nonetheless"
     ],
     "row": [
       "quarrel",
@@ -8106,6 +8107,14 @@
       "replacement_word": "watch",
       "display_replacement": "watch",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-14T20:37:56.170234Z",
+      "index": 2008,
+      "original_word": "however",
+      "replacement_word": "nonetheless",
+      "display_replacement": "nonetheless",
+      "similarity": 1.0
     }
   ]
 }
