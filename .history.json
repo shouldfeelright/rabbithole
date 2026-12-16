@@ -128,7 +128,8 @@
       "read",
       "tell",
       "aver",
-      "order"
+      "order",
+      "articulate"
     ],
     "shutting": [
       "shut",
@@ -8159,6 +8160,14 @@
       "replacement_word": "locomote",
       "display_replacement": "locomoting",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-16T00:09:11.898275Z",
+      "index": 2045,
+      "original_word": "said",
+      "replacement_word": "articulate",
+      "display_replacement": "articulated",
+      "similarity": 0.25
     }
   ]
 }
