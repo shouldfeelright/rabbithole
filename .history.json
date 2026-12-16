@@ -1841,6 +1841,9 @@
     ],
     "locomoting": [
       "locomote"
+    ],
+    "lock": [
+      "ringlet"
     ]
   },
   "changes": [
@@ -8168,6 +8171,14 @@
       "replacement_word": "articulate",
       "display_replacement": "articulated",
       "similarity": 0.25
+    },
+    {
+      "timestamp": "2026-12-16T00:09:16.246161Z",
+      "index": 1461,
+      "original_word": "lock",
+      "replacement_word": "ringlet",
+      "display_replacement": "ringlet",
+      "similarity": 0.125
     }
   ]
 }
