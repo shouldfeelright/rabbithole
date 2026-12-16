@@ -1847,6 +1847,9 @@
     ],
     "intellect": [
       "understanding"
+    ],
+    "spirit": [
+      "flavour"
     ]
   },
   "changes": [
@@ -8190,6 +8193,14 @@
       "replacement_word": "understanding",
       "display_replacement": "understanding",
       "similarity": 0.5333
+    },
+    {
+      "timestamp": "2026-12-16T15:14:29.202906Z",
+      "index": 2506,
+      "original_word": "spirit",
+      "replacement_word": "flavour",
+      "display_replacement": "flavour",
+      "similarity": 0.1667
     }
   ]
 }
