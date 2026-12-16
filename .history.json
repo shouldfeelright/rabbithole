@@ -1844,6 +1844,9 @@
     ],
     "lock": [
       "ringlet"
+    ],
+    "intellect": [
+      "understanding"
     ]
   },
   "changes": [
@@ -8179,6 +8182,14 @@
       "replacement_word": "ringlet",
       "display_replacement": "ringlet",
       "similarity": 0.125
+    },
+    {
+      "timestamp": "2026-12-16T00:09:20.690277Z",
+      "index": 73,
+      "original_word": "intellect",
+      "replacement_word": "understanding",
+      "display_replacement": "understanding",
+      "similarity": 0.5333
     }
   ]
 }
