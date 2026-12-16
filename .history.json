@@ -1850,6 +1850,9 @@
     ],
     "spirit": [
       "flavour"
+    ],
+    "dead": [
+      "beat"
     ]
   },
   "changes": [
@@ -8201,6 +8204,14 @@
       "replacement_word": "flavour",
       "display_replacement": "flavour",
       "similarity": 0.1667
+    },
+    {
+      "timestamp": "2026-12-16T15:14:35.027037Z",
+      "index": 1130,
+      "original_word": "dead",
+      "replacement_word": "beat",
+      "display_replacement": "beat",
+      "similarity": 0.5
     }
   ]
 }
