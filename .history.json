@@ -1855,6 +1855,9 @@
     ],
     "dead": [
       "beat"
+    ],
+    "delight": [
+      "pleasure"
     ]
   },
   "changes": [
@@ -8230,6 +8233,14 @@
       "replacement_word": "photo",
       "display_replacement": "photo",
       "similarity": 0.875
+    },
+    {
+      "timestamp": "2026-12-16T15:14:52.845206Z",
+      "index": 1467,
+      "original_word": "delight",
+      "replacement_word": "pleasure",
+      "display_replacement": "pleasure",
+      "similarity": 0.9231
     }
   ]
 }
