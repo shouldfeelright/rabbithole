@@ -1837,6 +1837,9 @@
     ],
     "sister": [
       "sis"
+    ],
+    "locomoting": [
+      "locomote"
     ]
   },
   "changes": [
@@ -8147,6 +8150,14 @@
       "original_word": "sister",
       "replacement_word": "sis",
       "display_replacement": "sis",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-16T00:09:07.592860Z",
+      "index": 386,
+      "original_word": "locomoting",
+      "replacement_word": "locomote",
+      "display_replacement": "locomoting",
       "similarity": 1.0
     }
   ]
