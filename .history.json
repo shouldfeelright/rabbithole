@@ -1834,6 +1834,9 @@
     ],
     "endured": [
       "stand"
+    ],
+    "sister": [
+      "sis"
     ]
   },
   "changes": [
@@ -8137,6 +8140,14 @@
       "replacement_word": "stand",
       "display_replacement": "stood",
       "similarity": 0.2
+    },
+    {
+      "timestamp": "2026-12-16T00:09:03.095269Z",
+      "index": 11,
+      "original_word": "sister",
+      "replacement_word": "sis",
+      "display_replacement": "sis",
+      "similarity": 1.0
     }
   ]
 }
