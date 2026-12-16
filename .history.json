@@ -1721,7 +1721,8 @@
       "dog"
     ],
     "picture": [
-      "ikon"
+      "ikon",
+      "photo"
     ],
     "been": [
       "exist"
@@ -8221,6 +8222,14 @@
       "replacement_word": "answer",
       "display_replacement": "answer",
       "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-16T15:14:46.888542Z",
+      "index": 444,
+      "original_word": "picture",
+      "replacement_word": "photo",
+      "display_replacement": "photo",
+      "similarity": 0.875
     }
   ]
 }
