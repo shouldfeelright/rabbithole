@@ -266,7 +266,8 @@
       "manage",
       "act",
       "set",
-      "exercise"
+      "exercise",
+      "answer"
     ],
     "did": [
       "behave",
@@ -8212,6 +8213,14 @@
       "replacement_word": "beat",
       "display_replacement": "beat",
       "similarity": 0.5
+    },
+    {
+      "timestamp": "2026-12-16T15:14:40.925286Z",
+      "index": 21,
+      "original_word": "do",
+      "replacement_word": "answer",
+      "display_replacement": "answer",
+      "similarity": 0.3333
     }
   ]
 }
