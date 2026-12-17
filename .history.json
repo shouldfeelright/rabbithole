@@ -1862,6 +1862,9 @@
     ],
     "orange": [
       "orangeness"
+    ],
+    "photo": [
+      "photograph"
     ]
   },
   "changes": [
@@ -8261,6 +8264,14 @@
       "replacement_word": "cause",
       "display_replacement": "caused",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-17T10:52:31.695300Z",
+      "index": 444,
+      "original_word": "photo",
+      "replacement_word": "photograph",
+      "display_replacement": "photograph",
+      "similarity": 1.0
     }
   ]
 }
