@@ -1001,7 +1001,8 @@
       "pop"
     ],
     "opened": [
-      "open"
+      "open",
+      "unfold"
     ],
     "respectable": [
       "sizable"
@@ -8272,6 +8273,14 @@
       "replacement_word": "photograph",
       "display_replacement": "photograph",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-17T10:52:37.144979Z",
+      "index": 2375,
+      "original_word": "opened",
+      "replacement_word": "unfold",
+      "display_replacement": "unfolded",
+      "similarity": 0.2222
     }
   ]
 }
