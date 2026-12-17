@@ -1443,7 +1443,8 @@
     "got": [
       "develop",
       "fix",
-      "have"
+      "have",
+      "cause"
     ],
     "game": [
       "biz"
@@ -8252,6 +8253,14 @@
       "replacement_word": "orangeness",
       "display_replacement": "orangeness",
       "similarity": 0.1176
+    },
+    {
+      "timestamp": "2026-12-17T10:52:26.213833Z",
+      "index": 225,
+      "original_word": "got",
+      "replacement_word": "cause",
+      "display_replacement": "caused",
+      "similarity": 0.4
     }
   ]
 }
