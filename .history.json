@@ -1858,6 +1858,9 @@
     ],
     "delight": [
       "pleasure"
+    ],
+    "orange": [
+      "orangeness"
     ]
   },
   "changes": [
@@ -8241,6 +8244,14 @@
       "replacement_word": "pleasure",
       "display_replacement": "pleasure",
       "similarity": 0.9231
+    },
+    {
+      "timestamp": "2026-12-17T10:52:20.268812Z",
+      "index": 467,
+      "original_word": "ORANGE",
+      "replacement_word": "orangeness",
+      "display_replacement": "orangeness",
+      "similarity": 0.1176
     }
   ]
 }
