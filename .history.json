@@ -790,7 +790,8 @@
       "cost"
     ],
     "fallen": [
-      "decrease"
+      "decrease",
+      "return"
     ],
     "however": [
       "notwithstanding",
@@ -8290,6 +8291,14 @@
       "replacement_word": "hold",
       "display_replacement": "held",
       "similarity": 0.5
+    },
+    {
+      "timestamp": "2026-12-18T10:26:20.851262Z",
+      "index": 506,
+      "original_word": "fallen",
+      "replacement_word": "return",
+      "display_replacement": "returned",
+      "similarity": 0.3333
     }
   ]
 }
