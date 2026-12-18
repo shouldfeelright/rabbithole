@@ -186,7 +186,8 @@
       "receive",
       "make",
       "own",
-      "throw"
+      "throw",
+      "hold"
     ],
     "indeed": [
       "so"
@@ -8281,6 +8282,14 @@
       "replacement_word": "unfold",
       "display_replacement": "unfolded",
       "similarity": 0.2222
+    },
+    {
+      "timestamp": "2026-12-18T10:26:15.833072Z",
+      "index": 369,
+      "original_word": "had",
+      "replacement_word": "hold",
+      "display_replacement": "held",
+      "similarity": 0.5
     }
   ]
 }
