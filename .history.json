@@ -1868,6 +1868,9 @@
     ],
     "photo": [
       "photograph"
+    ],
+    "knowledge": [
+      "noesis"
     ]
   },
   "changes": [
@@ -8299,6 +8302,14 @@
       "replacement_word": "return",
       "display_replacement": "returned",
       "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-18T10:26:25.644670Z",
+      "index": 672,
+      "original_word": "knowledge",
+      "replacement_word": "noesis",
+      "display_replacement": "noesis",
+      "similarity": 1.0
     }
   ]
 }
