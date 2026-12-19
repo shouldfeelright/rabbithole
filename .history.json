@@ -1872,6 +1872,9 @@
     ],
     "knowledge": [
       "noesis"
+    ],
+    "room": [
+      "way"
     ]
   },
   "changes": [
@@ -8319,6 +8322,14 @@
       "replacement_word": "hare",
       "display_replacement": "hare",
       "similarity": 0.9286
+    },
+    {
+      "timestamp": "2026-12-19T09:56:22.747807Z",
+      "index": 322,
+      "original_word": "room",
+      "replacement_word": "way",
+      "display_replacement": "way",
+      "similarity": 0.1538
     }
   ]
 }
