@@ -691,7 +691,8 @@
     ],
     "rabbit": [
       "lapin",
-      "cony"
+      "cony",
+      "hare"
     ],
     "its": [
       "IT"
@@ -8310,6 +8311,14 @@
       "replacement_word": "noesis",
       "display_replacement": "noesis",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-19T09:56:17.248153Z",
+      "index": 1194,
+      "original_word": "Rabbit",
+      "replacement_word": "hare",
+      "display_replacement": "hare",
+      "similarity": 0.9286
     }
   ]
 }
