@@ -575,7 +575,8 @@
       "mostly"
     ],
     "cake": [
-      "bar"
+      "bar",
+      "patty"
     ],
     "so": [
       "thusly",
@@ -8330,6 +8331,14 @@
       "replacement_word": "way",
       "display_replacement": "way",
       "similarity": 0.1538
+    },
+    {
+      "timestamp": "2026-12-20T09:59:50.724804Z",
+      "index": 2573,
+      "original_word": "cake",
+      "replacement_word": "patty",
+      "display_replacement": "patty",
+      "similarity": 0.2667
     }
   ]
 }
