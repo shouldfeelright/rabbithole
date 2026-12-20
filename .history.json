@@ -1876,6 +1876,9 @@
     ],
     "room": [
       "way"
+    ],
+    "orbit": [
+      "compass"
     ]
   },
   "changes": [
@@ -8339,6 +8342,14 @@
       "replacement_word": "patty",
       "display_replacement": "patty",
       "similarity": 0.2667
+    },
+    {
+      "timestamp": "2026-12-20T09:59:56.801006Z",
+      "index": 2164,
+      "original_word": "orbit",
+      "replacement_word": "compass",
+      "display_replacement": "compass",
+      "similarity": 0.3529
     }
   ]
 }
