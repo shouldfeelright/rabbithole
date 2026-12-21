@@ -1880,6 +1880,9 @@
     ],
     "orbit": [
       "compass"
+    ],
+    "slow": [
+      "decelerate"
     ]
   },
   "changes": [
@@ -8359,6 +8362,14 @@
       "replacement_word": "restorative",
       "display_replacement": "restorative",
       "similarity": 0.5
+    },
+    {
+      "timestamp": "2026-12-21T11:39:27.818280Z",
+      "index": 365,
+      "original_word": "slow",
+      "replacement_word": "decelerate",
+      "display_replacement": "decelerate",
+      "similarity": 1.0
     }
   ]
 }
