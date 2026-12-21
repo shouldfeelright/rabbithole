@@ -937,7 +937,8 @@
       "bit"
     ],
     "tonic": [
-      "soda"
+      "soda",
+      "restorative"
     ],
     "getting": [
       "acquire",
@@ -8350,6 +8351,14 @@
       "replacement_word": "compass",
       "display_replacement": "compass",
       "similarity": 0.3529
+    },
+    {
+      "timestamp": "2026-12-21T11:39:22.798870Z",
+      "index": 280,
+      "original_word": "tonic",
+      "replacement_word": "restorative",
+      "display_replacement": "restorative",
+      "similarity": 0.5
     }
   ]
 }
