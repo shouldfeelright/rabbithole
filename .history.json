@@ -1152,7 +1152,8 @@
       "prognosticate"
     ],
     "passage": [
-      "passing"
+      "passing",
+      "transition"
     ],
     "answer": [
       "response"
@@ -8392,6 +8393,14 @@
       "replacement_word": "card",
       "display_replacement": "card",
       "similarity": 0.2857
+    },
+    {
+      "timestamp": "2026-12-21T11:39:42.254285Z",
+      "index": 1189,
+      "original_word": "passage",
+      "replacement_word": "transition",
+      "display_replacement": "transition",
+      "similarity": 1.0
     }
   ]
 }
