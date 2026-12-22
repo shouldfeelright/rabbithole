@@ -1890,6 +1890,9 @@
     ],
     "wag": [
       "card"
+    ],
+    "understanding": [
+      "realize"
     ]
   },
   "changes": [
@@ -8401,6 +8404,14 @@
       "replacement_word": "transition",
       "display_replacement": "transition",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-22T11:15:42.657236Z",
+      "index": 73,
+      "original_word": "understanding",
+      "replacement_word": "realize",
+      "display_replacement": "realizing",
+      "similarity": 0.4
     }
   ]
 }
