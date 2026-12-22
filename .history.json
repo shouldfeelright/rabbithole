@@ -1893,6 +1893,9 @@
     ],
     "understanding": [
       "realize"
+    ],
+    "away": [
+      "by"
     ]
   },
   "changes": [
@@ -8412,6 +8415,14 @@
       "replacement_word": "realize",
       "display_replacement": "realizing",
       "similarity": 0.4
+    },
+    {
+      "timestamp": "2026-12-22T11:15:47.201856Z",
+      "index": 1213,
+      "original_word": "away",
+      "replacement_word": "by",
+      "display_replacement": "by",
+      "similarity": 0.5
     }
   ]
 }
