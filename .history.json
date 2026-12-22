@@ -462,7 +462,8 @@
       "rundle"
     ],
     "drink": [
-      "beverage"
+      "beverage",
+      "boozing"
     ],
     "nothing": [
       "zippo",
@@ -8423,6 +8424,14 @@
       "replacement_word": "by",
       "display_replacement": "by",
       "similarity": 0.5
+    },
+    {
+      "timestamp": "2026-12-22T11:15:51.739801Z",
+      "index": 1713,
+      "original_word": "DRINK",
+      "replacement_word": "boozing",
+      "display_replacement": "boozing",
+      "similarity": 0.2222
     }
   ]
 }
