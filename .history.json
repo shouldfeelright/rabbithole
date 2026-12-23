@@ -1897,6 +1897,9 @@
     ],
     "away": [
       "by"
+    ],
+    "matter": [
+      "affair"
     ]
   },
   "changes": [
@@ -8432,6 +8435,14 @@
       "replacement_word": "boozing",
       "display_replacement": "boozing",
       "similarity": 0.2222
+    },
+    {
+      "timestamp": "2026-12-23T11:18:50.561714Z",
+      "index": 1073,
+      "original_word": "matter",
+      "replacement_word": "affair",
+      "display_replacement": "affair",
+      "similarity": 1.0
     }
   ]
 }
