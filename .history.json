@@ -1900,6 +1900,9 @@
     ],
     "matter": [
       "affair"
+    ],
+    "thump": [
+      "clunk"
     ]
   },
   "changes": [
@@ -8442,6 +8445,14 @@
       "original_word": "matter",
       "replacement_word": "affair",
       "display_replacement": "affair",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-23T11:18:56.775651Z",
+      "index": 1134,
+      "original_word": "thump",
+      "replacement_word": "clunk",
+      "display_replacement": "clunk",
       "similarity": 1.0
     }
   ]
