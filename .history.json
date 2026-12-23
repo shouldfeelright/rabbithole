@@ -1906,6 +1906,9 @@
     ],
     "air": [
       "airwave"
+    ],
+    "masses": [
+      "mickle"
     ]
   },
   "changes": [
@@ -8465,6 +8468,14 @@
       "replacement_word": "airwave",
       "display_replacement": "airwave",
       "similarity": 0.1429
+    },
+    {
+      "timestamp": "2026-12-23T11:19:08.677580Z",
+      "index": 1668,
+      "original_word": "masses",
+      "replacement_word": "mickle",
+      "display_replacement": "mickle",
+      "similarity": 0.4
     }
   ]
 }
