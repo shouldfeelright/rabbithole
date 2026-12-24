@@ -1922,6 +1922,9 @@
     ],
     "showing": [
       "evidence"
+    ],
+    "cadmium": [
+      "Cd"
     ]
   },
   "changes": [
@@ -8529,6 +8532,14 @@
       "replacement_word": "resign",
       "display_replacement": "resigned",
       "similarity": 0.2
+    },
+    {
+      "timestamp": "2026-12-24T11:18:30.893169Z",
+      "index": 2086,
+      "original_word": "cadmium",
+      "replacement_word": "Cd",
+      "display_replacement": "Cd",
+      "similarity": 1.0
     }
   ]
 }
