@@ -1912,6 +1912,9 @@
     ],
     "drop": [
       "dip"
+    ],
+    "life": [
+      "biography"
     ]
   },
   "changes": [
@@ -8487,6 +8490,14 @@
       "replacement_word": "dip",
       "display_replacement": "dip",
       "similarity": 0.5333
+    },
+    {
+      "timestamp": "2026-12-24T11:18:04.927865Z",
+      "index": 2552,
+      "original_word": "life",
+      "replacement_word": "biography",
+      "display_replacement": "biography",
+      "similarity": 0.2857
     }
   ]
 }
