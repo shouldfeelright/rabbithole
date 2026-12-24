@@ -1918,6 +1918,9 @@
     ],
     "chance": [
       "probability"
+    ],
+    "showing": [
+      "evidence"
     ]
   },
   "changes": [
@@ -8509,6 +8512,14 @@
       "replacement_word": "probability",
       "display_replacement": "probability",
       "similarity": 0.3636
+    },
+    {
+      "timestamp": "2026-12-24T11:18:18.480670Z",
+      "index": 669,
+      "original_word": "showing",
+      "replacement_word": "evidence",
+      "display_replacement": "evidencing",
+      "similarity": 0.2
     }
   ]
 }
