@@ -1610,7 +1610,8 @@
       "reckon"
     ],
     "submitted": [
-      "submit"
+      "submit",
+      "resign"
     ],
     "look": [
       "feel",
@@ -8519,6 +8520,14 @@
       "original_word": "showing",
       "replacement_word": "evidence",
       "display_replacement": "evidencing",
+      "similarity": 0.2
+    },
+    {
+      "timestamp": "2026-12-24T11:18:24.406905Z",
+      "index": 1761,
+      "original_word": "submitted",
+      "replacement_word": "resign",
+      "display_replacement": "resigned",
       "similarity": 0.2
     }
   ]
