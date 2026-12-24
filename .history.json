@@ -1915,6 +1915,9 @@
     ],
     "life": [
       "biography"
+    ],
+    "chance": [
+      "probability"
     ]
   },
   "changes": [
@@ -8498,6 +8501,14 @@
       "replacement_word": "biography",
       "display_replacement": "biography",
       "similarity": 0.2857
+    },
+    {
+      "timestamp": "2026-12-24T11:18:12.082690Z",
+      "index": 667,
+      "original_word": "chance",
+      "replacement_word": "probability",
+      "display_replacement": "probability",
+      "similarity": 0.3636
     }
   ]
 }
