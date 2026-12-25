@@ -1930,6 +1930,9 @@
     ],
     "restorative": [
       "tonic"
+    ],
+    "managed": [
+      "cope"
     ]
   },
   "changes": [
@@ -8568,6 +8571,14 @@
       "original_word": "had",
       "replacement_word": "experience",
       "display_replacement": "experienced",
+      "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-25T11:25:59.651490Z",
+      "index": 495,
+      "original_word": "managed",
+      "replacement_word": "cope",
+      "display_replacement": "coped",
       "similarity": 0.3333
     }
   ]
