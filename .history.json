@@ -1117,7 +1117,8 @@
     ],
     "just": [
       "hardly",
-      "barely"
+      "barely",
+      "only"
     ],
     "manner": [
       "mode"
@@ -8539,6 +8540,14 @@
       "original_word": "cadmium",
       "replacement_word": "Cd",
       "display_replacement": "Cd",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-25T11:25:41.642833Z",
+      "index": 1222,
+      "original_word": "just",
+      "replacement_word": "only",
+      "display_replacement": "only",
       "similarity": 1.0
     }
   ]
