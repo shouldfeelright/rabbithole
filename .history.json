@@ -1926,6 +1926,9 @@
     ],
     "cadmium": [
       "Cd"
+    ],
+    "restorative": [
+      "tonic"
     ]
   },
   "changes": [
@@ -8549,6 +8552,14 @@
       "replacement_word": "only",
       "display_replacement": "only",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-25T11:25:48.353731Z",
+      "index": 280,
+      "original_word": "restorative",
+      "replacement_word": "tonic",
+      "display_replacement": "tonic",
+      "similarity": 0.5
     }
   ]
 }
