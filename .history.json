@@ -187,7 +187,8 @@
       "make",
       "own",
       "throw",
-      "hold"
+      "hold",
+      "experience"
     ],
     "indeed": [
       "so"
@@ -8560,6 +8561,14 @@
       "replacement_word": "tonic",
       "display_replacement": "tonic",
       "similarity": 0.5
+    },
+    {
+      "timestamp": "2026-12-25T11:25:54.156758Z",
+      "index": 1436,
+      "original_word": "had",
+      "replacement_word": "experience",
+      "display_replacement": "experienced",
+      "similarity": 0.3333
     }
   ]
 }
