@@ -1933,6 +1933,9 @@
     ],
     "managed": [
       "cope"
+    ],
+    "letdown": [
+      "disappointment"
     ]
   },
   "changes": [
@@ -8580,6 +8583,14 @@
       "replacement_word": "cope",
       "display_replacement": "coped",
       "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-26T10:53:17.830269Z",
+      "index": 475,
+      "original_word": "letdown",
+      "replacement_word": "disappointment",
+      "display_replacement": "disappointment",
+      "similarity": 1.0
     }
   ]
 }
