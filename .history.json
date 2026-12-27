@@ -1936,6 +1936,9 @@
     ],
     "letdown": [
       "disappointment"
+    ],
+    "shadow": [
+      "trace"
     ]
   },
   "changes": [
@@ -8591,6 +8594,14 @@
       "replacement_word": "disappointment",
       "display_replacement": "disappointment",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-27T11:01:39.129270Z",
+      "index": 411,
+      "original_word": "shadow",
+      "replacement_word": "trace",
+      "display_replacement": "trace",
+      "similarity": 0.2667
     }
   ]
 }
