@@ -1394,7 +1394,8 @@
       "correspond"
     ],
     "redeemed": [
-      "redeem"
+      "redeem",
+      "deliver"
     ],
     "person": [
       "someone"
@@ -8613,6 +8614,14 @@
       "replacement_word": "vocalise",
       "display_replacement": "vocalised",
       "similarity": 0.1667
+    },
+    {
+      "timestamp": "2026-12-27T11:01:51.223748Z",
+      "index": 899,
+      "original_word": "redeemed",
+      "replacement_word": "deliver",
+      "display_replacement": "delivered",
+      "similarity": 0.25
     }
   ]
 }
