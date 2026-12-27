@@ -1939,6 +1939,9 @@
     ],
     "shadow": [
       "trace"
+    ],
+    "articulated": [
+      "vocalise"
     ]
   },
   "changes": [
@@ -8602,6 +8605,14 @@
       "replacement_word": "trace",
       "display_replacement": "trace",
       "similarity": 0.2667
+    },
+    {
+      "timestamp": "2026-12-27T11:01:45.446192Z",
+      "index": 2045,
+      "original_word": "articulated",
+      "replacement_word": "vocalise",
+      "display_replacement": "vocalised",
+      "similarity": 0.1667
     }
   ]
 }
