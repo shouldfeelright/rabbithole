@@ -1944,6 +1944,9 @@
     ],
     "articulated": [
       "vocalise"
+    ],
+    "anteroom": [
+      "antechamber"
     ]
   },
   "changes": [
@@ -8630,6 +8633,14 @@
       "original_word": "nothing",
       "replacement_word": "zilch",
       "display_replacement": "zilch",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-28T12:55:39.483503Z",
+      "index": 1279,
+      "original_word": "anteroom",
+      "replacement_word": "antechamber",
+      "display_replacement": "antechamber",
       "similarity": 1.0
     }
   ]
