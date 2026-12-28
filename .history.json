@@ -470,7 +470,8 @@
       "zippo",
       "naught",
       "cypher",
-      "zero"
+      "zero",
+      "zilch"
     ],
     "fell": [
       "devolve",
@@ -8622,6 +8623,14 @@
       "replacement_word": "deliver",
       "display_replacement": "delivered",
       "similarity": 0.25
+    },
+    {
+      "timestamp": "2026-12-28T12:55:33.538831Z",
+      "index": 2109,
+      "original_word": "nothing",
+      "replacement_word": "zilch",
+      "display_replacement": "zilch",
+      "similarity": 1.0
     }
   ]
 }
