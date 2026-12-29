@@ -1947,6 +1947,9 @@
     ],
     "anteroom": [
       "antechamber"
+    ],
+    "rundle": [
+      "spoke"
     ]
   },
   "changes": [
@@ -8642,6 +8645,14 @@
       "replacement_word": "antechamber",
       "display_replacement": "antechamber",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-29T12:12:40.616093Z",
+      "index": 850,
+      "original_word": "rundle",
+      "replacement_word": "spoke",
+      "display_replacement": "spoke",
+      "similarity": 0.7619
     }
   ]
 }
