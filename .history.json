@@ -1954,6 +1954,9 @@
     ],
     "malarkey": [
       "jazz"
+    ],
+    "leaf": [
+      "leafage"
     ]
   },
   "changes": [
@@ -8672,6 +8675,14 @@
       "original_word": "malarkey",
       "replacement_word": "jazz",
       "display_replacement": "jazz",
+      "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-29T12:12:58.072482Z",
+      "index": 1146,
+      "original_word": "leaf",
+      "replacement_word": "leafage",
+      "display_replacement": "leafage",
       "similarity": 1.0
     }
   ]
