@@ -639,7 +639,8 @@
       "spate"
     ],
     "cd": [
-      "cadmium"
+      "cadmium",
+      "candela"
     ],
     "numbering": [
       "total"
@@ -8653,6 +8654,14 @@
       "replacement_word": "spoke",
       "display_replacement": "spoke",
       "similarity": 0.7619
+    },
+    {
+      "timestamp": "2026-12-29T12:12:46.536704Z",
+      "index": 2086,
+      "original_word": "Cd",
+      "replacement_word": "candela",
+      "display_replacement": "candela",
+      "similarity": 0.2353
     }
   ]
 }
