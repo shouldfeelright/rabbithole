@@ -1951,6 +1951,9 @@
     ],
     "rundle": [
       "spoke"
+    ],
+    "malarkey": [
+      "jazz"
     ]
   },
   "changes": [
@@ -8662,6 +8665,14 @@
       "replacement_word": "candela",
       "display_replacement": "candela",
       "similarity": 0.2353
+    },
+    {
+      "timestamp": "2026-12-29T12:12:52.267392Z",
+      "index": 2042,
+      "original_word": "malarkey",
+      "replacement_word": "jazz",
+      "display_replacement": "jazz",
+      "similarity": 1.0
     }
   ]
 }
