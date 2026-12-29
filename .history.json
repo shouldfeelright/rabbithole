@@ -1957,6 +1957,9 @@
     ],
     "leaf": [
       "leafage"
+    ],
+    "ambit": [
+      "compass"
     ]
   },
   "changes": [
@@ -8684,6 +8687,14 @@
       "replacement_word": "leafage",
       "display_replacement": "leafage",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-29T12:13:03.699019Z",
+      "index": 1583,
+      "original_word": "ambit",
+      "replacement_word": "compass",
+      "display_replacement": "compass",
+      "similarity": 0.1176
     }
   ]
 }
