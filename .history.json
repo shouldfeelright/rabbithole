@@ -1963,6 +1963,9 @@
     ],
     "evidencing": [
       "certify"
+    ],
+    "comprised": [
+      "represent"
     ]
   },
   "changes": [
@@ -8706,6 +8709,14 @@
       "replacement_word": "certify",
       "display_replacement": "certifying",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T11:42:05.787186Z",
+      "index": 1282,
+      "original_word": "comprised",
+      "replacement_word": "represent",
+      "display_replacement": "represented",
+      "similarity": 0.3333
     }
   ]
 }
