@@ -1960,6 +1960,9 @@
     ],
     "ambit": [
       "compass"
+    ],
+    "evidencing": [
+      "certify"
     ]
   },
   "changes": [
@@ -8695,6 +8698,14 @@
       "replacement_word": "compass",
       "display_replacement": "compass",
       "similarity": 0.1176
+    },
+    {
+      "timestamp": "2026-12-30T11:42:00.941721Z",
+      "index": 669,
+      "original_word": "evidencing",
+      "replacement_word": "certify",
+      "display_replacement": "certifying",
+      "similarity": 1.0
     }
   ]
 }
