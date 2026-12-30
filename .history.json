@@ -1969,6 +1969,9 @@
     ],
     "led": [
       "head"
+    ],
+    "ledge": [
+      "shelf"
     ]
   },
   "changes": [
@@ -8728,6 +8731,14 @@
       "replacement_word": "head",
       "display_replacement": "headed",
       "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-30T11:42:16.135700Z",
+      "index": 458,
+      "original_word": "ledge",
+      "replacement_word": "shelf",
+      "display_replacement": "shelf",
+      "similarity": 0.375
     }
   ]
 }
