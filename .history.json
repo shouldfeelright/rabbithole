@@ -1966,6 +1966,9 @@
     ],
     "comprised": [
       "represent"
+    ],
+    "led": [
+      "head"
     ]
   },
   "changes": [
@@ -8716,6 +8719,14 @@
       "original_word": "comprised",
       "replacement_word": "represent",
       "display_replacement": "represented",
+      "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-30T11:42:11.093976Z",
+      "index": 1479,
+      "original_word": "led",
+      "replacement_word": "head",
+      "display_replacement": "headed",
       "similarity": 0.3333
     }
   ]
