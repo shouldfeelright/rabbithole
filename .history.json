@@ -1976,6 +1976,9 @@
     ],
     "rarity": [
       "infrequency"
+    ],
+    "maintaining": [
+      "conserve"
     ]
   },
   "changes": [
@@ -8759,6 +8762,14 @@
       "replacement_word": "infrequency",
       "display_replacement": "infrequency",
       "similarity": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T12:03:25.974859Z",
+      "index": 2483,
+      "original_word": "maintaining",
+      "replacement_word": "conserve",
+      "display_replacement": "conserving",
+      "similarity": 0.6667
     }
   ]
 }
