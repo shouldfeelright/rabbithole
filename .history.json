@@ -1979,6 +1979,9 @@
     ],
     "maintaining": [
       "conserve"
+    ],
+    "pink": [
+      "pinko"
     ]
   },
   "changes": [
@@ -8770,6 +8773,14 @@
       "replacement_word": "conserve",
       "display_replacement": "conserving",
       "similarity": 0.6667
+    },
+    {
+      "timestamp": "2026-12-31T12:03:31.062860Z",
+      "index": 120,
+      "original_word": "pink",
+      "replacement_word": "pinko",
+      "display_replacement": "pinko",
+      "similarity": 0.1176
     }
   ]
 }
