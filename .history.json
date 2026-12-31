@@ -1089,7 +1089,8 @@
     ],
     "seen": [
       "figure",
-      "visualise"
+      "visualise",
+      "check"
     ],
     "poker": [
       "salamander"
@@ -8739,6 +8740,14 @@
       "replacement_word": "shelf",
       "display_replacement": "shelf",
       "similarity": 0.375
+    },
+    {
+      "timestamp": "2026-12-31T12:03:15.583669Z",
+      "index": 241,
+      "original_word": "seen",
+      "replacement_word": "check",
+      "display_replacement": "checked",
+      "similarity": 0.3333
     }
   ]
 }
