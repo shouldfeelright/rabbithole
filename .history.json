@@ -1973,6 +1973,9 @@
     ],
     "ledge": [
       "shelf"
+    ],
+    "rarity": [
+      "infrequency"
     ]
   },
   "changes": [
@@ -8748,6 +8751,14 @@
       "replacement_word": "check",
       "display_replacement": "checked",
       "similarity": 0.3333
+    },
+    {
+      "timestamp": "2026-12-31T12:03:20.759545Z",
+      "index": 261,
+      "original_word": "rarity",
+      "replacement_word": "infrequency",
+      "display_replacement": "infrequency",
+      "similarity": 1.0
     }
   ]
 }
