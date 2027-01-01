@@ -993,7 +993,8 @@
       "theme"
     ],
     "head": [
-      "principal"
+      "principal",
+      "drumhead"
     ],
     "rung": [
       "round"
@@ -8781,6 +8782,14 @@
       "replacement_word": "pinko",
       "display_replacement": "pinko",
       "similarity": 0.1176
+    },
+    {
+      "timestamp": "2027-01-01T12:27:14.096796Z",
+      "index": 2491,
+      "original_word": "head",
+      "replacement_word": "drumhead",
+      "display_replacement": "drumhead",
+      "similarity": 0.2667
     }
   ]
 }
