@@ -1983,6 +1983,9 @@
     ],
     "pink": [
       "pinko"
+    ],
+    "estimation": [
+      "estimate"
     ]
   },
   "changes": [
@@ -8790,6 +8793,14 @@
       "replacement_word": "drumhead",
       "display_replacement": "drumhead",
       "similarity": 0.2667
+    },
+    {
+      "timestamp": "2027-01-01T12:27:18.573425Z",
+      "index": 723,
+      "original_word": "estimation",
+      "replacement_word": "estimate",
+      "display_replacement": "estimate",
+      "similarity": 0.2222
     }
   ]
 }
