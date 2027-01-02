@@ -1986,6 +1986,9 @@
     ],
     "estimation": [
       "estimate"
+    ],
+    "beasts": [
+      "savage"
     ]
   },
   "changes": [
@@ -8801,6 +8804,14 @@
       "replacement_word": "estimate",
       "display_replacement": "estimate",
       "similarity": 0.2222
+    },
+    {
+      "timestamp": "2027-01-02T11:14:55.878389Z",
+      "index": 1797,
+      "original_word": "beasts",
+      "replacement_word": "savage",
+      "display_replacement": "savage",
+      "similarity": 0.75
     }
   ]
 }
